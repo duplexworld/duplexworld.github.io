@@ -7,6 +7,13 @@ types, and one twelve-metric suite in three pillars, across 3,825 scored convers
 387 hours of simulated speech.
 
 Live: https://duplexworld.github.io/
+Paper: https://arxiv.org/abs/2608.10716
+
+**Sibling benchmark: DuplexWorld-Omni** (full-duplex *audio-visual* agents in five live worlds):
+[project page](https://duplexworld.github.io/omni/) ·
+[arXiv 2612.14354](https://arxiv.org/abs/2612.14354) ·
+[code](https://github.com/duplexworld/duplexworld-benchmark) ·
+[dataset](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni)
 
 ## Looking at it locally
 
